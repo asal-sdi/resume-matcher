@@ -1,0 +1,51 @@
+{
+    "jobs": [
+        {
+            "job_id": 1,
+            "title": "backend developer",
+            "description": "lorum ipsum",
+            "criteria": [
+                "django",
+                "node js"
+            ],
+            "candidates": [
+                {
+                    "candidate_id": 1,
+                    "personal_info": {
+                        "name": "asal saeedi",
+                        "email": "saeediasalhni8413845"
+                    },
+                    "education": "bahonar",
+                    "experience_years": 3.0,
+                    "skills": [],
+                    "projects": "",
+                    "match_percentages": {
+                        "django": 0.0,
+                        "node js": 0.0
+                    }
+                },
+                {
+                    "candidate_id": "cc772589-e303-418f-8a9d-64d3428b629d",
+                    "personal_info": {
+                        "name": "asal saeedi",
+                        "email": "saeediasal4567",
+                        "phone": "0987654321",
+                        "location": "tehran"
+                    },
+                    "education": "bahonar",
+                    "experience_years": 5.0,
+                    "skills": [
+                        "python",
+                        "sql",
+                        "djano"
+                    ],
+                    "projects": "computational intelligence",
+                    "match_percentages": {
+                        "django": 72,
+                        "node js": 72
+                    }
+                }
+            ]
+        }
+    ]
+}
